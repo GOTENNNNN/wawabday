@@ -1,0 +1,118 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hidden {
+    display: none !important;
+    visibility: hidden;
+    opacity: 0;
+}
+
+h1 { color: #ff69b4; }
+
+input, button {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background-color: #ff1493; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.photo-card img {
+    width: 100%;
+    border-radius: 10px;
+    border: 5px solid white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#cake {
+    font-size: 80px;
+    margin: 20px;
+}
+
+/* Gallery Section Styling */
+.gallery {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.gallery h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #ff69b4;
+    letter-spacing: 1px;
+}
+
+/* The Grid System */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 20px; /* Even spacing between photos */
+}
+
+/* Formal Photo Card styling */
+.photo-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px; /* Smooth corners */
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    aspect-ratio: 1 / 1; /* Makes every photo a perfect square */
+    border: 8px solid #ffffff; /* Formal polaroid-style border */
+}
+
+.photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This prevents the image from stretching */
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* Subtle Hover Effect */
+.photo-item:hover img {
+    transform: scale(1.05); /* Zooms in slightly when hovered */
+}
+
+/* Responsive: 1 column on small phones */
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
